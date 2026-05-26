@@ -1,5 +1,6 @@
 {
   "codeConnect": {
+    "parser": "html",
     "include": ["components/**/*.figma.ts"],
     "label": "HTML",
     "language": "html",
