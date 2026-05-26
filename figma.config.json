@@ -1,0 +1,8 @@
+{
+  "codeConnect": {
+    "include": ["components/**/*.figma.ts"],
+    "label": "HTML",
+    "language": "html",
+    "documentUrl": "https://www.figma.com/design/V37OtiiFMt2JgD2OmmhnL1/Zoya-Web-Revamp---Client-Export-access"
+  }
+}

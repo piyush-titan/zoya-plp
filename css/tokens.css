@@ -1,0 +1,94 @@
+/* =============================================================
+   ZOYA DESIGN TOKENS
+   Source of truth: Figma file "Zoya Web Revamp"
+   https://www.figma.com/design/V37OtiiFMt2JgD2OmmhnL1/
+   
+   HOW TO UPDATE: Ask Copilot:
+   "Extract all Figma variables from [frame-link] and update tokens.css"
+   ============================================================= */
+
+:root {
+
+  /* --- COLORS --- */
+  /* Populate from Figma Variables panel → Color tokens */
+  --color-primary: ;
+  --color-primary-hover: ;
+  --color-secondary: ;
+  --color-accent: ;
+
+  --color-text-primary: ;
+  --color-text-secondary: ;
+  --color-text-muted: ;
+  --color-text-inverse: ;
+
+  --color-bg-page: ;
+  --color-bg-card: ;
+  --color-bg-overlay: ;
+
+  --color-border: ;
+  --color-border-focus: ;
+
+  --color-success: ;
+  --color-error: ;
+  --color-warning: ;
+
+  /* --- TYPOGRAPHY --- */
+  --font-family-base: ;
+  --font-family-heading: ;
+
+  --font-size-xs: ;
+  --font-size-sm: ;
+  --font-size-md: ;
+  --font-size-lg: ;
+  --font-size-xl: ;
+  --font-size-2xl: ;
+  --font-size-3xl: ;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --line-height-tight: ;
+  --line-height-base: ;
+  --line-height-loose: ;
+
+  --letter-spacing-tight: ;
+  --letter-spacing-normal: 0;
+  --letter-spacing-wide: ;
+
+  /* --- SPACING --- */
+  --spacing-1: ;
+  --spacing-2: ;
+  --spacing-3: ;
+  --spacing-4: ;
+  --spacing-5: ;
+  --spacing-6: ;
+  --spacing-8: ;
+  --spacing-10: ;
+  --spacing-12: ;
+  --spacing-16: ;
+  --spacing-20: ;
+  --spacing-24: ;
+
+  /* --- BORDER RADIUS --- */
+  --radius-sm: ;
+  --radius-md: ;
+  --radius-lg: ;
+  --radius-xl: ;
+  --radius-full: 9999px;
+
+  /* --- SHADOWS --- */
+  --shadow-sm: ;
+  --shadow-md: ;
+  --shadow-lg: ;
+
+  /* --- LAYOUT --- */
+  --container-max-width: ;
+  --container-padding: ;
+
+  /* --- TRANSITIONS --- */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 400ms ease;
+}
